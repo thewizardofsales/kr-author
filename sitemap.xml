@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://author.me/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,5 +31,33 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://author.me/am-patience-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://author.me/am-patience-turns-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://author.me/how-to-read-aloud-to-young-children.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://author.me/am-read-aloud-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://author.me/teaching-kids-about-shabbos.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://author.me/am-shabbos-kids-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://author.me/teaching-kids-to-share.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://author.me/am-sharing-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://author.me/purim-with-young-children.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://author.me/am-purim-kids-1200.webp</image:loc></image:image>
   </url>
 </urlset>
